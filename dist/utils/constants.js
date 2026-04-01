@@ -1,0 +1,12 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.STATUS = exports.ROLES = void 0;
+exports.ROLES = {
+    VIEWER: "VIEWER",
+    ANALYST: "ANALYST",
+    ADMIN: "ADMIN",
+};
+exports.STATUS = {
+    ACTIVE: "ACTIVE",
+    INACTIVE: "INACTIVE",
+};
